@@ -1,7 +1,7 @@
 url: https://status.digitalocean.com/api/v2/status.json
 status: up
 code: 200
-responseTime: 102
-lastUpdated: 2026-12-12T23:09:31.429Z
+responseTime: 100
+lastUpdated: 2026-12-13T23:10:02.509Z
 startTime: 2021-06-03T17:35:44.000Z
 generator: Upptime <https://github.com/upptime/upptime>
